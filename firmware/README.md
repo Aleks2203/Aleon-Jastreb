@@ -1,3 +1,5 @@
 # Firmware
 
-Reserved for Aleon-authored ESP32-WROOM firmware and related documentation. The initial source material identifies an ESP32-WROOM, FlySky FS-iA6B receiver, and PCA9685 PWM driver. The control architecture and signal allocation are not fully specified. No flight-ready firmware is included.
+The current controller selection is ESP32-WROOM. The PCA9685 is the selected servo-driver board.
+
+No production firmware is included yet. Future firmware documentation should identify controller and board revision, toolchain and library versions, signal definitions, control logic, failsafe behaviour, fault reporting, bench-test evidence, and known limitations.

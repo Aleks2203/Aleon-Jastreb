@@ -1,7 +1,9 @@
 # Changelog
 
-## 2026-12-14 — Initial project record
-- Established the Јастреб repository structure.
-- Recorded the fixed-wing tractor-propeller concept and dedicated ground launch platform.
-- Transcribed preliminary specifications and component selection from the supplied notes.
-- Recorded the original two-motor, two-ESC arrangement.
+## 2026-12-14 — Initial repository documentation
+- Added project overview and structure.
+- Added original design sketches.
+- Recorded preliminary aerodynamic notes and launch-platform concept.
+- Added electronics architecture and preliminary bill of materials.
+- Confirmed two motors and two ESCs.
+- Added rights notice, verification plan, and open design questions.

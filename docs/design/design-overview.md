@@ -1,13 +1,23 @@
 # Design overview
 
-## Configuration
+## Project identity
+- Name: Јастреб (Jastreb / Hawk)
+- Project owner/brand: Aleon
+- Type: Fixed-wing pull-drone (tractor-propeller configuration)
 
-The concept is a compact fixed-wing aircraft with a tractor propeller, control surfaces, a rear tail assembly, radio control, and onboard electronics. It is not VTOL. A dedicated ground launch platform is included as part of the system concept.
+## Concept
+The aircraft is a fixed-wing design with propeller(s) at the front in a pulling arrangement. The concept includes a dedicated ground launch platform. The platform is part of the overall system, not an optional accessory.
 
-## Source record
+## Preliminary configuration
+- Two Velox V2207 V3, 2250 KV brushless motors
+- Two 40 A ESCs
+- 3S 5000 mAh LiPo battery
+- ESP32-WROOM controller
+- FlySky FS-iA6B receiver
+- Two FS90 servos and two MG90S servos
+- PCA9685 servo driver
+- LM2596 DC-DC converter
+- PLA noted as airframe material
 
-The original handwritten sheets are intended to be retained in `original-sketches/`. Text transcriptions elsewhere are secondary records; consult the originals whenever handwriting or notation is ambiguous.
-
-## Drawing interpretation
-
-Marked dimensions include 380, 320, 200, 150, 130, 127, 100, 80 and 30 mm, plus 8 cm and 20 cm. The sketches do not establish complete datums, tolerances, a final airfoil definition, mass-properties model, centre-of-gravity envelope, or a verified structural design.
+## Status and limitations
+This documents the concept and current component selection. It is not a validated aerodynamic design, structural substantiation, or flight-readiness assessment. Dimensions and performance values remain preliminary until checked against complete drawings and measurements.

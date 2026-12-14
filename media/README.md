@@ -1,3 +1,3 @@
 # Media
 
-Reserved for project photographs, renders, presentation graphics, and other Aleon-created media. Preserve dated originals and revisions.
+Place project progress photographs, renders, and presentation media here. Include dates, short descriptions, and revision context. Preserve original source material separately from edited or annotated copies.
