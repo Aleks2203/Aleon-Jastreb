@@ -2,12 +2,13 @@
 
 **An Aleon fixed-wing pull-propeller UAV project**
 
-Јастреб (Jastreb, “Hawk”) is a fixed-wing unmanned aircraft project developed under the Aleon name. This repository records the original concept, preliminary design notes, component selection, airframe and launch-platform documentation, and future engineering work.
+Јастреб (Jastreb, “Hawk”) is a fixed-wing unmanned aircraft project developed under the Aleon name. This repository records the original concept, preliminary design notes, component selection, solar-power concept, airframe and launch-platform documentation, and future engineering work.
 
 > **Project status:** Preliminary design and component documentation. Values transcribed from the original sketches are design notes, not independently validated performance data.
 
 ## Project structure
 - [Design overview](docs/design/design-overview.md)
+- [Solar power concept](docs/design/solar-power.md)
 - [Original design sketches](docs/design/original-sketches/)
 - [Preliminary aerodynamic notes](docs/aerodynamics/preliminary-notes.md)
 - [Electronics architecture](docs/electronics/architecture.md)
@@ -24,6 +25,8 @@
 | Aircraft type | Fixed-wing, tractor/pull-propeller |
 | Propulsion | Two brushless motors, two ESCs |
 | Battery | 3S 5000 mAh LiPo |
+| Solar power | Photovoltaic panels planned; count and electrical specification TBD |
+| Solar array mass | Approximately 160 g discussed; unverified estimate |
 | Radio receiver | FlySky FS-iA6B |
 | Servo actuation | 2 × FS90 and 2 × MG90S |
 | Servo driver | PCA9685 |
@@ -32,7 +35,7 @@
 | Structure material noted | PLA |
 | Launch concept | Dedicated ground launch platform |
 
-The two motors and two ESCs are intentional and are represented as such throughout this repository.
+The two motors and two ESCs are intentional and are represented as such throughout this repository. Solar-panel specifications and their actual contribution to the aircraft's energy budget remain unverified.
 
 ## Documentation conventions
 - Sketch values are transcribed as recorded and are not presented as proven results.
