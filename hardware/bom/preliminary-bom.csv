@@ -1,0 +1,12 @@
+Quantity,Category,Component,Recorded designation,Status,Notes
+1,Lighting,White LED,White LED,Preliminary,From handwritten list
+1,Controller,Microcontroller,ESP32-WROOM,Preliminary,From handwritten list
+2,Propulsion,Brushless motor,Velox V3 V2207 2250KV,Preliminary,Two motors; designation identifies motor type/brand
+1,Power,Battery,3S 5000mAh LiPo,Preliminary,From handwritten list
+1,Power,DC-DC converter,LM2596,Preliminary,Exact module variant not specified
+1,Power,Power splitter,XT60 Y-splitter,Preliminary,From handwritten list
+1,Radio,Receiver,FlySky FS-iA6B,Preliminary,From handwritten list
+2,Propulsion,ESC,40A ESC,Preliminary,Two ESCs for the two-motor arrangement
+2,Actuation,Servo,FS90,Preliminary,From handwritten list
+2,Actuation,Servo,MG90S,Preliminary,From handwritten list
+1,Control,PWM servo driver,PCA9685,Preliminary,From handwritten list
