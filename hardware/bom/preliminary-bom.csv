@@ -3,10 +3,11 @@ Item,Quantity,Component,Specification / model,Notes
 2,1,Controller,ESP32-WROOM,Main controller
 3,2,Brushless motor,Velox V2207 V3 2250 KV,Two motors
 4,1,Battery,3S 5000 mAh LiPo,Main battery
-5,1,DC-DC converter,LM2596,Converter module
-6,1,Power splitter,XT60 Y-splitter,Distribution component
-7,1,Radio receiver,FlySky FS-iA6B,Receiver
-8,2,ESC,40 A,Two ESCs
-9,2,Servo,FS90,Servo
-10,2,Servo,MG90S,Servo
-11,1,Servo driver,PCA9685,Servo driver board
+5,1,Solar photovoltaic panel,TBD,TBD panel count and model; preliminary array mass estimate approximately 160 g total unverified
+6,1,DC-DC converter,LM2596,Converter module; solar charge-control suitability not yet established
+7,1,Power splitter,XT60 Y-splitter,Distribution component
+8,1,Radio receiver,FlySky FS-iA6B,Receiver
+9,2,ESC,40 A,Two ESCs
+10,2,Servo,FS90,Servo
+11,2,Servo,MG90S,Servo
+12,1,Servo driver,PCA9685,Servo driver board
