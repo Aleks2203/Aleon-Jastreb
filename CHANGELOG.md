@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-14 — Solar concept added
+- Added a preliminary solar-power concept document.
+- Linked solar integration from the design overview.
+- Recorded the approximately 160 g array-mass figure as an unverified estimate; panel count and electrical specifications remain TBD.
+
 ## 2026-12-14 — Initial repository documentation
 - Added project overview and structure.
 - Added original design sketches.
