@@ -1,0 +1,24 @@
+# CAD temporary / backup files
+*.bak
+*.tmp
+*.autosave
+*.lock
+
+# Build and editor output
+build/
+dist/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Firmware build output
+.pio/
+*.elf
+*.bin
+*.map
+
+# Local analysis output
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
