@@ -1,73 +1,53 @@
 # Јастреб (Jastreb)
-### An Aleon fixed-wing pull-launch aircraft project
 
-**Јастреб** (*Jastreb*, “Hawk”) is an Aleon experimental fixed-wing aircraft concept using a tractor/pull-propeller arrangement and a dedicated ground launch platform. It is **not VTOL**. The platform is an integral part of the system concept.
+**An Aleon fixed-wing pull-propeller UAV project**
 
-**Status:** Preliminary concept and component documentation  
-**Project:** Aleon — Јастреб  
-**Record initiated:** 14 December 2026
+Јастреб (Jastreb, “Hawk”) is a fixed-wing unmanned aircraft project developed under the Aleon name. This repository records the original concept, preliminary design notes, component selection, airframe and launch-platform documentation, and future engineering work.
 
-## Configuration
+> **Project status:** Preliminary design and component documentation. Values transcribed from the original sketches are design notes, not independently validated performance data.
 
-| Item | Preliminary record |
+## Project structure
+- [Design overview](docs/design/design-overview.md)
+- [Original design sketches](docs/design/original-sketches/)
+- [Preliminary aerodynamic notes](docs/aerodynamics/preliminary-notes.md)
+- [Electronics architecture](docs/electronics/architecture.md)
+- [Preliminary bill of materials](hardware/bom/preliminary-bom.csv)
+- [Launch platform concept](docs/launch-platform/concept.md)
+- [Verification and validation plan](docs/verification/validation-plan.md)
+- [Open design questions](docs/decisions/open-questions.md)
+- [Firmware notes](firmware/README.md)
+- [Airframe notes](hardware/airframe/README.md)
+
+## Configuration at a glance
+| Item | Preliminary specification |
 |---|---|
-| Aircraft type | Fixed-wing, tractor-propeller |
-| Propulsion | 2 × Velox V3 V2207, 2250 KV motors |
-| ESCs | 2 × 40 A |
+| Aircraft type | Fixed-wing, tractor/pull-propeller |
+| Propulsion | Two brushless motors, two ESCs |
 | Battery | 3S 5000 mAh LiPo |
-| Controller | ESP32-WROOM |
-| Receiver | FlySky FS-iA6B |
+| Radio receiver | FlySky FS-iA6B |
+| Servo actuation | 2 × FS90 and 2 × MG90S |
 | Servo driver | PCA9685 |
-| Servos | 2 × FS90; 2 × MG90S |
-| Power conversion | LM2596 |
-| Power splitter | XT60 Y-splitter |
-| Lighting | 1 white LED |
-| Material noted | PLA |
-| Launch | Dedicated ground platform; not VTOL |
+| Main controller | ESP32-WROOM |
+| DC-DC converter | LM2596 |
+| Structure material noted | PLA |
+| Launch concept | Dedicated ground launch platform |
 
-## Preliminary aerodynamic/design notes
+The two motors and two ESCs are intentional and are represented as such throughout this repository.
 
-Values transcribed from the original handwritten sheet; they are not independently validated performance data.
+## Documentation conventions
+- Sketch values are transcribed as recorded and are not presented as proven results.
+- Unconfirmed dimensions and component details are marked as preliminary.
+- Changes to the design should be recorded in the project documentation and changelog.
+- No flight-readiness or safety certification is implied by these documents.
 
-| Parameter | Recorded value |
-|---|---:|
-| Reynolds number, Re | 500,000 |
-| Air density, ρ | 1.225 kg/m³ |
-| Reference area, S | 0.03 m² |
-| Velocity, V | 5.9 m/s |
-| Lift coefficient, Cₗ | 1.2 |
-| Lift, L | 0.8 N |
-| Angle of attack, α | 8° |
-| Ncrit | 5 |
-| Chord, c | 0.1 m |
-| Weight, W | 0.8 N |
+## Rights and ownership
+© 2026 Aleon. All rights reserved.
 
-Marked dimensions include 380, 320, 200, 150, 130, 127, 100, 80 and 30 mm, plus 8 cm and 20 cm. Datums are not yet established. The handwritten propeller designation is transcribed as **Gemfan 51477-3** and requires confirmation.
+The project-specific documentation, original sketches, drawings, CAD files, photographs, and original software in this repository are reserved by their respective rights holder, except where a file states otherwise. No licence is granted to reproduce, redistribute, modify, or commercially exploit those materials without prior written permission.
 
-## Repository map
+General engineering principles, aerodynamic concepts, and commonplace aircraft configurations are not claimed as exclusive property by this notice.
 
-- `docs/design/` — design overview and original source sketches
-- `docs/aerodynamics/` — preliminary aerodynamic notes
-- `docs/electronics/` — electronics architecture
-- `docs/launch-platform/` — launch platform concept
-- `docs/verification/` — review and validation planning
-- `docs/decisions/` — open design questions
-- `hardware/bom/` — preliminary bill of materials
-- `hardware/airframe/` — airframe records and future CAD
-- `hardware/launch-platform/` — platform records and future CAD
-- `firmware/` — future ESP32 firmware documentation
-- `media/` — project media
+See COPYRIGHT.md for the full notice.
 
-## Engineering record
-
-The two-motor/two-ESC configuration is intentional. All listed specifications remain preliminary until checked against exact component datasheets and project records. Sketch dimensions are not manufacturing drawings, and the repository does not imply flight readiness.
-
-## Safety and scope
-
-This is an experimental model-aircraft project. Any future testing requires appropriate supervision, a controlled permitted environment, and compliance with applicable aviation rules. No flight-readiness or safety certification is implied.
-
-## Rights
-
-Copyright © 2026 Aleon. All rights reserved. Project-specific original documentation, sketches, drawings, CAD, graphics, and software are reserved; no licence is granted to reproduce, redistribute, modify, or commercially exploit those materials without written permission. This notice does not claim ownership of general engineering principles, aerodynamic concepts, or commonplace aircraft configurations. See [COPYRIGHT.md](COPYRIGHT.md).
-
-**Aleon — Јастреб**
+---
+**Aleon — Јастреб / Jastreb**
